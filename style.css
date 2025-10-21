@@ -1,0 +1,485 @@
+@import url("https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Oswald:wght@200..700&display=swap");
+* {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  overflow-x: hidden;
+  font-size: clamp(45%, 1vw + 45%, 62.5%);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+body {
+  font: 400 1.6rem/2.4rem "Mulish";
+  font-size: clamp(1.4rem, 1vw + 0.6rem, 1.6rem);
+  margin: 0;
+}
+
+h1 {
+  font: 300 11.6rem/13.2rem "Oswald";
+  margin: 0;
+  font-size: clamp(5.6rem, 6vw + 2.2rem, 11.6rem);
+  line-height: clamp(6.4rem, 6vw + 3.4rem, 13.2rem);
+  text-transform: uppercase;
+}
+
+h2 {
+  margin: 0;
+  font: 400 3.2rem/4rem "Oswald";
+  text-transform: uppercase;
+}
+
+h3 {
+  margin: 0;
+  font: 400 2rem/2.8rem "Oswald";
+  text-transform: uppercase;
+}
+
+h4 {
+  margin: 0;
+  font: 400 1.6rem/2.4rem "Oswald";
+}
+
+a {
+  margin: 1rem 2rem;
+  font: 400 1.6rem "Oswald";
+  color: #ffffff;
+  text-decoration: none;
+}
+
+ul,
+li {
+  margin: 0;
+  padding: 0;
+  margin-block-start: 0;
+  margin-block-end: 0;
+}
+
+header {
+  color: #ffffff;
+  height: 6rem;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #222222;
+}
+header .icon {
+  margin: 2rem;
+}
+header .text {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.hero {
+  background-color: #222222;
+  color: #ffffff;
+  display: flex;
+  flex-direction: row;
+  padding: 0rem 2rem;
+  height: calc(100vh - 6rem);
+}
+.hero .vertical-bar {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6rem 2.2rem 6rem 0rem;
+  gap: 1.2rem;
+  height: 100%;
+}
+.hero .vertical-bar__text {
+  font: 500 1.2rem/1.6rem "Mulish";
+  writing-mode: vertical-lr;
+  transform: rotate(180deg);
+  text-wrap: nowrap;
+}
+.hero .vertical-bar__line {
+  width: 0.1rem;
+  height: 53.6rem;
+  background: white;
+}
+.hero .job {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 76rem;
+  margin-left: 2rem;
+  padding-bottom: 6rem;
+  padding-top: 16rem;
+}
+.hero .job__scroll-down {
+  cursor: pointer;
+  font: 400 1.6rem/2.4rem "Mulish";
+  font-size: clamp(1.4rem, 1vw + 0.4rem, 1.6rem);
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+.hero .job__scroll-down .arrow {
+  width: 2.4rem;
+  height: 2.4rem;
+}
+.hero .job__scroll-down a {
+  margin: 0;
+  font: 400 1.6rem "Mulish";
+}
+.hero .job-container {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 4rem;
+}
+.hero .job-container__stats {
+  display: flex;
+  gap: 6rem;
+}
+.hero .job-container__stats-cont {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.8rem;
+}
+.hero .job-container__stats-digits {
+  font: 300 4.8rem/5.4rem "Oswald";
+}
+.hero .job-container__stats-text {
+  font: 400 1.6rem/2.4rem "Mulish";
+  margin-left: 2.6rem;
+}
+.hero .job-container__description {
+  text-transform: uppercase;
+}
+.hero .photo_1 {
+  height: 100%;
+  padding: 6rem 4rem;
+  display: flex;
+  align-items: center;
+}
+.hero .photo_1 .photo {
+  max-width: 100%;
+  max-height: 22rem;
+  aspect-ratio: 1/1;
+  width: 22rem;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.hero .right-photo {
+  padding: 6rem 0rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.hero .right-photo .photo {
+  max-height: 37.4rem;
+  aspect-ratio: 3/4;
+  width: 28rem;
+  max-width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.hero .right-photo__description {
+  display: flex;
+  flex-direction: row;
+  justify-content: end;
+  align-items: end;
+}
+
+.about {
+  color: #222222;
+  font-weight: 300;
+}
+.about img {
+  max-height: 44rem;
+  -o-object-fit: cover;
+     object-fit: cover;
+  aspect-ratio: 1/1;
+}
+.about h2 {
+  margin: 4rem 0 1.2rem 0;
+}
+.about__container {
+  padding: 6rem 2rem;
+  display: flex;
+  flex-direction: row;
+  gap: 4rem;
+}
+.about__container > * {
+  flex: 1;
+}
+.about__column-2 {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+.about__column-3 {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+.portfolio {
+  height: 75vh;
+}
+.portfolio__prevBtn {
+  left: 0;
+}
+.portfolio__nextBtn {
+  right: 0;
+}
+.portfolio-cont {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+}
+.portfolio__slider {
+  height: 100%;
+  display: flex;
+}
+.portfolio button {
+  position: absolute;
+  top: 50%;
+  translate: 0 -50%;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  border: none;
+  font-size: 30px;
+  padding: 10px;
+  z-index: 10;
+  cursor: pointer;
+}
+
+.prices {
+  padding: 6rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+.prices__description {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+.prices__description-heading {
+  font: 400 3.2rem/4rem "Oswald";
+  text-transform: uppercase;
+}
+.prices__description-text {
+  font-weight: 300;
+}
+.prices__cards-cont {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-gap: 4rem;
+}
+.prices-card {
+  border: 0.1rem solid #000000;
+  padding: 2.4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 4.4rem;
+}
+.prices-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+.prices-card__body ul {
+  padding-left: 0;
+  font-weight: 300;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.26rem;
+}
+.prices-card__body ul li {
+  position: relative;
+  padding-left: 1.5rem;
+}
+.prices-card__body ul li::before {
+  content: url(./image/list-style-icon.svg);
+  position: absolute;
+  left: 0;
+  color: #ff9800;
+  font-size: 1.2em;
+  line-height: 1;
+}
+.prices-card__footer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+.prices-card__footer-text {
+  font-style: italic;
+}
+
+.buy-button {
+  background-color: #000000;
+  color: #ffffff;
+  height: 6rem;
+  font: 400 1.6rem/2.4rem "Oswald";
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.faq {
+  color: #fff;
+  background-color: #222222;
+  display: flex;
+  align-items: start;
+  padding: 6rem 2rem;
+}
+.faq__description {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+.faq__description-title {
+  font: 400 3.2rem/4rem "Oswald";
+}
+.faq details {
+  width: 100%;
+}
+.faq details summary {
+  position: relative;
+  list-style: none;
+  cursor: pointer;
+  padding-right: 2rem;
+  text-transform: uppercase;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #fff;
+  padding: 1.8rem 0;
+}
+.faq summary::after {
+  width: 24px;
+  height: 24px;
+  content: url("./image/plus.svg");
+}
+.faq details[open] p {
+  font-weight: 300;
+  margin: 0;
+  padding-bottom: 2rem;
+  padding-top: 1.8rem;
+  border-bottom: 1px solid #fff;
+}
+.faq details[open] summary {
+  border: none;
+  padding: 0;
+  margin: 0;
+  padding-top: 1.8rem;
+}
+.faq details[open] summary::after {
+  width: 24px;
+  height: 24px;
+  content: url("./image/minus.svg");
+}
+
+.faq > * {
+  flex: 1;
+}
+
+.form-sign-up {
+  padding: 6rem 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+.form-sign-up__form {
+  display: flex;
+  justify-content: center;
+  gap: 0.8rem;
+  width: 100%;
+}
+.form-sign-up__form input {
+  flex: 1;
+  height: 6rem;
+  min-width: 25.6rem;
+  max-width: 35.6rem;
+}
+.form-sign-up__form input[name=first-name]::-moz-placeholder {
+  text-transform: uppercase;
+  color: #989898;
+  padding: 1.8rem 1.2rem;
+  font: 300 1.6rem/2.4rem "Oswald";
+}
+.form-sign-up__form input[name=first-name]::placeholder {
+  text-transform: uppercase;
+  color: #989898;
+  padding: 1.8rem 1.2rem;
+  font: 300 1.6rem/2.4rem "Oswald";
+}
+.form-sign-up__form button {
+  height: 6rem;
+  min-width: 20rem;
+  max-width: 30rem;
+}
+
+.contacts {
+  background-color: #222222;
+  padding: 2rem 0;
+  display: flex;
+  justify-content: center;
+}
+.contacts > * {
+  cursor: pointer;
+  font: 300 2rem/2.4rem "Oswald";
+  padding: 1.8rem 2rem;
+}
+
+@media (hover: hover) {
+  .buy-button:hover {
+    color: #000000;
+    background-color: #ff3c3c;
+  }
+  a:hover {
+    color: #ff3c3c;
+  }
+  .arrow:hover {
+    color: #ff3c3c;
+  }
+}
+@media (max-width: 768px) {
+  .hero .photo_1 {
+    display: none;
+  }
+  .about img {
+    max-height: 72.8rem;
+    -o-object-fit: cover;
+       object-fit: cover;
+    aspect-ratio: 1/1;
+  }
+  .about__container {
+    padding: 6rem 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+  }
+  .about__photo-3 {
+    display: none;
+  }
+  .prices__cards-cont {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 4rem;
+  }
+  .faq {
+    flex-direction: column;
+  }
+  .faq > * {
+    width: 100%;
+  }
+}/*# sourceMappingURL=style.css.map */
